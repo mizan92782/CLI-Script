@@ -1,5 +1,4 @@
 # Temporary & Environment
-.env
 *.local
 venv/
 env/
@@ -16,4 +15,5 @@ temp_interactive_push.bat
 # OS & Editor
 .DS_Store
 .idea/
-.vscode/
+config.bat
+node_modules
